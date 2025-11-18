@@ -1,0 +1,17 @@
+-classpath '/Users/josephine/Documents/Yrgo/Utvecklingsverktyg/IdeaProjects/libraryGradle/build/classes/java/main:/Users/josephine/Documents/Yrgo/Utvecklingsverktyg/IdeaProjects/libraryGradle/build/resources/main'
+-quiet 
+-d '/Users/josephine/Documents/Yrgo/Utvecklingsverktyg/IdeaProjects/libraryGradle/build/docs/javadoc'
+-windowtitle 'libraryGradle 1.0-SNAPSHOT API'
+-doctitle 'libraryGradle 1.0-SNAPSHOT API'
+-notimestamp 
+'/Users/josephine/Documents/Yrgo/Utvecklingsverktyg/IdeaProjects/libraryGradle/src/main/java/ui/Main.java'
+'/Users/josephine/Documents/Yrgo/Utvecklingsverktyg/IdeaProjects/libraryGradle/src/main/java/models/BookNotFoundException.java'
+'/Users/josephine/Documents/Yrgo/Utvecklingsverktyg/IdeaProjects/libraryGradle/src/main/java/models/Material.java'
+'/Users/josephine/Documents/Yrgo/Utvecklingsverktyg/IdeaProjects/libraryGradle/src/main/java/models/LoanNotFoundException.java'
+'/Users/josephine/Documents/Yrgo/Utvecklingsverktyg/IdeaProjects/libraryGradle/src/main/java/models/Customer.java'
+'/Users/josephine/Documents/Yrgo/Utvecklingsverktyg/IdeaProjects/libraryGradle/src/main/java/models/LoanAlreadyExistsException.java'
+'/Users/josephine/Documents/Yrgo/Utvecklingsverktyg/IdeaProjects/libraryGradle/src/main/java/models/Loan.java'
+'/Users/josephine/Documents/Yrgo/Utvecklingsverktyg/IdeaProjects/libraryGradle/src/main/java/models/BookCatalog.java'
+'/Users/josephine/Documents/Yrgo/Utvecklingsverktyg/IdeaProjects/libraryGradle/src/main/java/models/Book.java'
+'/Users/josephine/Documents/Yrgo/Utvecklingsverktyg/IdeaProjects/libraryGradle/src/main/java/utilities/LoanStatus.java'
+'/Users/josephine/Documents/Yrgo/Utvecklingsverktyg/IdeaProjects/libraryGradle/src/main/java/utilities/GenderType.java'

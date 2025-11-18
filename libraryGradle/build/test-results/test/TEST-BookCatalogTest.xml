@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="BookCatalogTest" tests="5" skipped="0" failures="0" errors="0" timestamp="2025-11-18T14:05:54.331Z" hostname="Josephines-MacBook-Air.local" time="0.007">
+  <properties/>
+  <testcase name="testAddABook()" classname="BookCatalogTest" time="0.004"/>
+  <testcase name="testFindBook()" classname="BookCatalogTest" time="0.0"/>
+  <testcase name="testFindBookIgnoringCase()" classname="BookCatalogTest" time="0.001"/>
+  <testcase name="testFindBookWithExtraSpaces()" classname="BookCatalogTest" time="0.0"/>
+  <testcase name="testFindBookThatDoesntExist()" classname="BookCatalogTest" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
