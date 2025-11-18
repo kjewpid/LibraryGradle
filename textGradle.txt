@@ -1,0 +1,20 @@
+Gradle
+1. gradle compileJava / ./gradlew compileJava - För att kompilera java-klassfilerna. Sparas is build/classes/java/main/... 
+2. gradle javadoc / ./gradlew javadoc - För att generera javadoc(dokumentation). Html filen går att hitta i build/docs/javadoc/index.html
+3. gradle jar / ./gradlew jar - För att generera en JAR-fil (kompilerar, testar, och skapar slutligen JAR-fil). Går att hitta i build/libs/jarFileName.jar
+   la till följande bit kod i gradle.build för att sedan kunna köra jar-filen i terminalen;
+   build{
+    jar {
+        manifest {
+            attributes 'Main-Class': 'ui.Main'
+        }
+    }
+}
+4. gradle run / ./gradle run - För att köra main-klassen. Lade till plugin 'application' för detta och konfigurerade main-klassen till "ui.Main".
+   För att konfigurera main-klassen:
+   application{
+       mainClass = 'ui.Main'
+   }
+5. gradle clean / ./gradlew clean - För att rensa bygget, likt maven, dvs. ta bort alla genererade klassfiler och andra filer från tidigare bygge(build)
+6. gradle test / ./gradlew test - För att köra JUnit testerna jag skrivit, behövde inte kompilera dem först eftersom det görs automatiskt när man
+   kör denna task 
